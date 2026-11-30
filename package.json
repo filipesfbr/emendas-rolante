@@ -1,6 +1,6 @@
 {
   "name": "emendas-rolante",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "type": "module",
   "description": "Emendas parlamentares federais, estaduais e municipais de Rolante-RS: quem indicou, quanto chegou e o que foi feito com o dinheiro, com dados da CGU, do FNS, do Transferegov e do Portal da Transparência da Prefeitura. Site independente.",
@@ -18,11 +18,11 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.11",
     "eslint": "^10.15.0",
     "globals": "^17.13.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.73.0",
+    "typescript-eslint": "^8.74.0",
     "vitest": "^5.0.5"
   },
   "workspaces": [
