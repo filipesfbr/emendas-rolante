@@ -1,6 +1,6 @@
 {
-  "coletado_em": "2026-11-23T14:14:00-03:00",
-  "iniciado_em": "2026-11-23T13:57:32-03:00",
+  "coletado_em": "2026-12-25T14:39:52-03:00",
+  "iniciado_em": "2026-12-25T14:24:01-03:00",
   "anos": [
     2025,
     2026
@@ -15,8 +15,8 @@
     "cgu": {
       "pagina": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares",
       "zip": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares/EmendasParlamentares.zip",
-      "atualizado_em": "2026-11-19T22:36:28.000Z",
-      "dados_ate": "2026-11"
+      "atualizado_em": "2026-12-18T04:55:05.000Z",
+      "dados_ate": "2026-12"
     },
     "fns": {
       "portal": "https://consultafns.saude.gov.br/"
@@ -27,10 +27,10 @@
     "rs": {
       "portal": "https://www.transparencia.rs.gov.br/emendas-parlamentares/emendas-parlamentares-estaduais/dados/",
       "destinacao": "https://arquivostransparencia.sefaz.rs.gov.br/DadosAbertos/Emendas%20Parlamentares%20Estaduais.zip",
-      "destinacao_atualizada_em": "2026-11-23T12:57:53.000Z",
+      "destinacao_atualizada_em": "2026-12-23T20:00:36.000Z",
       "despesas_atualizadas_em": {
-        "2025": "2026-05-30T03:15:43.000Z",
-        "2026": "2026-11-23T11:49:52.000Z"
+        "2025": "2026-12-23T18:56:25.000Z",
+        "2026": "2026-12-21T18:50:28.000Z"
       }
     },
     "abase": {
@@ -52,8 +52,8 @@
     }
   },
   "arquivos": {
-    "historico.json": "sha256:c76736f1da0dc4809c6809fbfbdd0f9fd3d90c1959fd7ca9dffa8175946f8612",
-    "emendas/2025.json": "sha256:9190e2d1da949ab12b069199c85229bb15c9c75e386131297ae8004ab03afea5",
-    "emendas/2026.json": "sha256:6ab27e24446e406b9c8905c3f46a972a3d3652ed7da47d0d7abc265abd6a5607"
+    "historico.json": "sha256:eb42c5dbd3864d7111845564cca77671cb53bd01adccd670637458967904fe39",
+    "emendas/2025.json": "sha256:b3834113da34507a8e1050294b5afeb70c0f4317254eb0927fa01455202ac5a7",
+    "emendas/2026.json": "sha256:5a6d7002663423e012c0b4839f3e01fb94c7d957f06a01954b0d35296ca204c6"
   }
 }
