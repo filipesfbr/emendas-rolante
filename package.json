@@ -1,6 +1,6 @@
 {
   "name": "emendas-rolante",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "private": true,
   "type": "module",
   "description": "Emendas parlamentares federais, estaduais e municipais de Rolante-RS: quem indicou, quanto chegou e o que foi feito com o dinheiro, com dados da CGU, do FNS, do Transferegov e do Portal da Transparência da Prefeitura. Site independente.",
@@ -12,12 +12,13 @@
     "coletar": "node coletor/src/coletar.ts",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "build": "tsc -p tsconfig.json && npm run build -w site",
+    "build": "node node_modules/@typescript/native/bin/tsc -p tsconfig.json && npm run build -w site",
     "test": "vitest run",
     "dev": "npm run dev -w site"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@typescript/native": "npm:typescript@7.1.2",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
